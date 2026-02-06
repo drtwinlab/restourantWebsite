@@ -1,0 +1,239 @@
+/* --- 1. Сброс и Базовые настройки (Reset & Base) --- */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    /* Цветовая палитра для удобного управления */
+    --primary-color: #007AFF; /* Системный синий */
+    --primary-hover: #0056b3;
+    --text-color: #333333;
+    --bg-color: #f5f5f7;
+    --font-stack: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+body {
+    font-family: var(--font-stack);
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased; /* Улучшает рендеринг шрифтов на Mac */
+}
+
+/* --- 2. Типографика (Typography) --- */
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 1rem;
+}
+
+h1 {
+    font-size: 3rem;       /* 48px */
+    letter-spacing: -0.02em;
+}
+
+h2 {
+    font-size: 2.25rem;    /* 36px */
+}
+
+p {
+    font-size: 1rem;       /* 16px */
+    margin-bottom: 1.5rem;
+    max-width: 65ch;       /* Оптимальная длина строки для чтения */
+}
+
+.lead {
+    font-size: 1.25rem;    /* 20px */
+    font-weight: 300;
+    color: #666;
+}
+
+/* Контейнер для центрирования контента */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 4rem 2rem;
+}
+
+/* --- 3. Компоненты: Кнопки (Buttons) --- */
+.button-group {
+    display: flex;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.75rem 1.5rem;
+    font-family: var(--font-stack);
+    font-size: 1rem;
+    font-weight: 600;
+    border: none;
+    border-radius: 8px; /* Скругленные углы */
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+    text-decoration: none;
+}
+
+/* Стиль основной кнопки */
+.btn-primary {
+    background-color: var(--primary-color);
+    color: #ffffff;
+    box-shadow: 0 4px 6px rgba(0, 122, 255, 0.2);
+}
+
+.btn-primary:hover {
+    background-color: var(--primary-hover);
+    transform: translateY(-1px);
+    box-shadow: 0 6px 8px rgba(0, 122, 255, 0.3);
+}
+
+.btn-primary:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 4px rgba(0, 122, 255, 0.2);
+}
+
+/* Стиль вторичной кнопки */
+.btn-secondary {
+    background-color: #ffffff;
+    color: var(--text-color);
+    border: 1px solid #d1d1d6;
+}
+
+.btn-secondary:hover {
+    background-color: #e5e5ea;
+    border-color: #c7c7cc;
+}
+
+#header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+     background-color: #fafafa;
+     padding: 2rem;
+ 
+}
+header{
+       position: sticky;
+       top: 0;
+       box-shadow: 5px 5px 10px #ccc;
+}
+#menu {
+    display: flex;
+    align-items: center;
+    margin: 15px;
+}
+    
+.simple-footer {
+  padding: 40px 20px;
+  background: #ffffff;
+  color: #333;
+  font-family: sans-serif;
+  border-top: 1px solid #ddd;
+}
+
+footer{ background-color: #ffffff; padding: 2rem 0 2rem 0;box-shadow: 0 -1px 6px rgba(207, 207, 207, 0.2); }
+.footer-content {
+    
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap; /* Чтобы на мобилках не ломалось */
+  gap: 20px;
+  padding: 0 5rem 0 5rem;
+}
+
+.footer-info h3 {
+  margin: 0 0 10px 0;
+}
+
+
+.footer-links a:hover {
+  color: #000;
+}
+
+.footer-socials a {
+  color: #333;
+  text-decoration: none;
+  margin-left: 10px;
+}
+
+.copyright {
+  margin-bottom: 0;
+  margin-top: 30px;
+  font-size: 14px;
+  color: #999;
+}
+.footer-content{
+    margin-top: 0 2rem 2rem 2rem;
+}
+/* Для мобилок всё в колонку */
+@media (max-width: 600px) {
+  .footer-content {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+.footer-links {
+  display: flex;
+  gap: 20px;
+}
+
+.nav-btn {
+  /* Сбрасываем дефолтные стили кнопки */
+  background: none;
+  border: none;
+  padding: 0;
+  font: inherit;
+  cursor: pointer;
+  outline: inherit;
+  
+  /* Стилизуем как ссылку */
+  color: #666;
+  transition: color 0.2s ease;
+}
+
+.nav-btn:hover {
+  color: #000;
+  text-decoration: underline; /* Если хочешь эффект ссылки при наведении */
+}
+
+.nav-btn:active {
+  transform: translateY(1px); /* Легкий клик-эффект */
+}
+
+#content {
+    margin: 3rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+
+}
+
+.introDiv {
+    display: flex;
+    margin-top: 3rem;
+    gap: 2em;
+    max-width: 1150px;
+    
+}
+.cardContainer {
+    display:flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+}
+
+h2 { 
+  hyphens: auto;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+}
