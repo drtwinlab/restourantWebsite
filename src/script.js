@@ -29,7 +29,8 @@ mainPage();
 
 
 contactButton.addEventListener("click", () => {
-fullReset(); 
+fullReset();
+contactPage();
 })
 }
 
@@ -46,7 +47,8 @@ mainPage();
 
 
 contactButton2.addEventListener("click", () => {
-fullReset(); 
+fullReset();
+contactPage();
 })
 }
 
@@ -54,6 +56,5 @@ return (headerSwitch(), footerSwitch());
 
 }
 
-//mainPage();
-contactPage();
+mainPage();
 pageSwitch();
